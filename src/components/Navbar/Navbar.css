@@ -1,0 +1,16 @@
+nav{
+    background-color: var(--bg-color);
+    box-shadow: 0px 0.1px rgb(138, 138, 138);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 10px;
+}
+
+:root[data-theme="light"] {
+    --bg-color: #ffffff;
+  }
+  
+  :root[data-theme="dark"] {
+    --bg-color: #1A1B2D;
+  }

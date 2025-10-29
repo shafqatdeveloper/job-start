@@ -1,0 +1,199 @@
+.card {
+    background: var(--panel-bg);
+    color: var(--text-color);
+    border-radius: 16px;
+    padding: 18px;
+    margin-top: 10px;
+    margin-left: 2px;
+    margin-right: 2px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    border: 1px solid var(--panel-border);
+  }
+
+  
+  #back-link{
+    color: var(--text-color);
+}
+
+  
+  .card-header {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .card-title {
+    color: var(--text-color);
+    font-weight: 600;
+  }
+  
+  .card-subtitle {
+    margin-top: 2px;
+    font-size: 0.9rem;
+    color: var(--muted-text);
+  }
+  
+  .rows-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  .input-row {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(160px, 1fr)) 80px;
+    gap: 10px;
+    align-items: start;
+    background: var(--row-bg);
+    border: 1px solid var(--row-border);
+    padding: 12px;
+    border-radius: 12px;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .field label {
+    font-size: 0.85rem;
+    color: var(--muted-text);
+  }
+  
+  .field input[type="text"],
+  .field input[type="email"],
+  .field input[type="tel"]{
+    background: var(--input-bg);
+    color: var(--text-color);
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    outline: none;
+    transition: border-color .2s ease, background .2s ease;
+    font-family: "Inter", sans-serif;
+  }
+  .field input[type="file"] {
+    background: var(--input-bg);
+    color: var(--text-color);
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    padding: 7px 12px;
+    outline: none;
+    transition: border-color .2s ease, background .2s ease;
+    font-family: "Inter", sans-serif;
+  }
+  
+  .field input::placeholder { color: var(--placeholder); }
+  
+  .field input:focus {
+    border-color: var(--focus);
+    background: var(--input-focus-bg);
+  }
+  
+  .has-error input {
+    border-color: var(--danger);
+  }
+  .error {
+    color: var(--danger);
+    font-size: 0.78rem;
+  }
+  
+  .row-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  
+  .btn {
+    border: 1px solid var(--button-border);
+    background: var(--button-bg);
+    color: var(--text-color);
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease, opacity .2s ease;
+  }
+  .btn:hover { background: var(--button-hover-bg); }
+  .btn:disabled { opacity: .6; cursor: not-allowed; }
+  
+  .btn.add { }
+  .btn.remove { }
+  
+  .card-footer {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: flex-end;
+  }
+  .btn.primary {
+    border: none;
+    background: var(--primary);
+    color: #fff;
+  }
+  .btn.primary:hover { filter: brightness(1.05); }
+  
+  .submit-error {
+    color: var(--danger);
+    margin-right: auto;
+    font-size: 0.9rem;
+  }
+  
+  :root[data-theme="light"] {
+    --text-color: #1e1e1e;
+    --muted-text: #6b7280;
+    --placeholder: #9aa0a6;
+  
+    --panel-bg: #ffffff;
+    --panel-border: #e5e7eb;
+  
+    --row-bg: #fafafa;
+    --row-border: #e5e7eb;
+  
+    --input-bg: #ffffff;
+    --input-focus-bg: #ffffff;
+    --input-border: #d1d5db;
+  
+    --button-bg: #f3f4f6;
+    --button-hover-bg: #e5e7eb;
+    --button-border: #e5e7eb;
+  
+    --primary: #4b68ff;
+    --focus: #3a57e8;
+  
+    --danger: #dc2626;
+  }
+  
+  :root[data-theme="dark"] {
+    --text-color: #C0C4D0;
+    --muted-text: #9ca3af;
+    --placeholder: #8291a3;
+  
+    --panel-bg: #0f1423;
+    --panel-border: #202a3a;
+  
+    --row-bg: #121a2b;
+    --row-border: #263349;
+  
+    --input-bg: #1b2435;
+    --input-focus-bg: #1d2840;
+    --input-border: #2b3a52;
+  
+    --button-bg: #1b2435;
+    --button-hover-bg: #1f2b41;
+    --button-border: #2b3a52;
+  
+    --primary: #5e81f4;
+    --focus: #5e81f4;
+  
+    --danger: #ef4444;
+  }
+  
+  @media (max-width: 1200px) {
+    .input-row { grid-template-columns: 1fr 1fr; }
+    .row-actions { justify-content: flex-start; }
+  }
+  

@@ -1,0 +1,93 @@
+.table-container {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .table-header{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      color: var(--text-color);
+      text-decoration: none;
+  }
+
+  #back-link{
+      color: var(--text-color);
+  }
+
+  #add-link{
+      background-color: var(--text-color);
+    color: var(--button-text-color);
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    text-decoration: none;
+    gap: 5px;
+    border-radius: 3px;
+}
+  
+  .table-title {
+    color: var(--text-color);
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .custom-table {
+    flex: 1;
+  }
+  .MuiDataGrid-root {
+    background-color: var(--table-bg);
+    border: none !important;
+    font-family: "Inter", sans-serif;
+  }
+  
+  .MuiDataGrid-columnHeaders {
+    background-color: var(--header-bg);
+    color: var(--text-color);
+    border-bottom: 1px solid var(--divider-color);
+    font-weight: 600;
+  }
+  
+  .MuiDataGrid-cell {
+    color: var(--text-color);
+    border-bottom: 1px solid var(--divider-color);
+  }
+  
+  .MuiDataGrid-row:hover {
+    background-color: var(--hover-bg);
+  }
+  
+  .MuiDataGrid-footerContainer {
+    background-color: var(--header-bg);
+    color: var(--text-color);
+    border-top: 1px solid var(--divider-color);
+  }
+  :root[data-theme="light"] {
+    --bg-color: #ffffff;
+    --table-bg: #ffffff;
+    --header-bg: #e6e6e6;
+    --hover-bg: #f3f3f3;
+    --text-color: #1e1e1e;
+    --button-text-color: #c0c4d0;
+    --divider-color: #e0e0e0;
+  }
+  
+  :root[data-theme="dark"] {
+    --bg-color: #1a1b2d;
+    --table-bg: #1f2937;
+    --header-bg: #2a3142;
+    --hover-bg: #364856;
+    --text-color: #c0c4d0;
+    --button-text-color: #1e1e1e;
+    --divider-color: #374151;
+  }
+  
